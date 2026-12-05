@@ -320,3 +320,45 @@ padding-top: 80px;
   color: rgba(0, 0, 0, 0.5);
   padding-bottom: 10px;
 }
+.padding-top-content{
+  padding-top: 80px;
+}
+/* donate  */
+.donate{
+  text-align: center;
+}
+.donate-heading h3{
+ font-size: 40px;
+ font-weight: 700;
+ padding-bottom: 24px;
+}
+.donate-heading p{
+  line-height: 1.5;
+  color: rgba(0, 0, 0, 0.5);
+  padding-bottom: 32px;
+}
+.donate-taka{
+  display: flex;
+  gap: 24px;
+  justify-content: space-around;
+  padding-bottom: 32px;
+}
+.all-taka-btn{
+  font-size: 40px;
+  font-weight: 700;
+  padding: 40px;
+  box-shadow: 0px 0px 0px 0px;
+  background-color: #ffffff;
+  border-radius: 16px;
+}
+.all-taka-btn-2{
+  background-color: #c6e4d6;
+}
+.donate input {
+  padding: 20px 422px;
+  border: none;
+  font-size: 18px;
+}
+.donate-btn{
+  padding-top: 32px;
+}
