@@ -362,3 +362,26 @@ padding-top: 80px;
 .donate-btn{
   padding-top: 32px;
 }
+/* subscribe  */
+.subscribe{
+  margin-top: 80px;
+  padding: 80px 100px;
+  background-color: #c6e4d6;
+  border-radius: 24px;
+  text-align: center;
+}
+.sub-content h3{
+  padding-bottom: 16px;
+  font-size: 40px;
+  font-weight: 700;
+}
+.sub-content p{
+  color: rgba(0, 0, 0, 0.5);
+  line-height: 1.5;
+  max-width: 622px;
+  margin: auto;
+}
+.sub-content input{
+  padding: 18px 403px 18px 40px;
+  margin: 24px 0;
+}
