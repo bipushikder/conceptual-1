@@ -123,3 +123,90 @@ body{
   max-width: 64px;
   padding-bottom: 24px;
 }
+/* vision  */
+.vision{
+
+}
+.vision-heading h2{
+  font-size: 40px;
+  font-family: 700;
+  padding-bottom: 24px;
+  color: #0e0e0e;
+}
+.vision-heading p{
+  line-height: 1.5;
+  padding-bottom: 32px;
+  color: rgba(0, 0, 0, 0.5);
+}
+.vision-content{
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  
+}
+.vision-cards{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0px 0px 1px 0px;
+  max-width: 410px;
+  height: 326px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  padding: 32px;
+  /* border: 1px solid crimson; */
+  border: none;
+  position: relative;
+}
+.card-1-bg{
+  /* background-color: rgba(84, 144, 245, 0.3); */
+  background-color: #5490f533;
+}
+.card-2-bg{
+  /* background-color: rgba(9, 161, 92, 0.3); */
+  background-color: #c6e4d6FF;
+}
+.card-3-bg{
+  /* background-color: rgba(247, 235, 207, 0.5); */
+  background-color: #f7ebcfFF;
+}
+.vision-cards img{
+  max-width: 62px;
+  padding-bottom: 12px;
+}
+.vision-cards h4{
+   font-size: 20px;
+  font-family: 700;
+}
+.vision-cards p{
+   line-height: 1.5;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.vision-b{
+  position: absolute;
+  bottom: 0;
+  padding-bottom: 32px;
+}
+.vision-btn{
+  font-size: 18px;
+  font-weight: 600;
+  padding: 11px 20px;
+  color: #ffffff;
+  /* background-color: #006a50; */
+  border: none;
+  border-radius: 8px;
+  width: fit-content;
+  margin-top: 15px;
+  position: bottom-left;
+}
+.btn-blue{
+  background-color: #5490f5FF;
+}
+.btn-green{
+  background-color: #09a15cFF;
+}
+.btn-orange{
+  background-color: #ffc239FF;
+}
+
